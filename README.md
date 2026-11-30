@@ -33,7 +33,7 @@ To go PRO: open **Settings**, copy your **Device ID**, send it to the developer,
 Requires Android 8.0 or newer.
 
 ## Privacy
-Seraphim DJ works on your own music files on your phone. To manage licenses and keep the app secure it sends this information to the developer's server (Google Firebase): a random **Device ID**, your phone **model**, **Android version**, **app version**, your plan, and the time the app was last opened. It does not read your contacts, messages or location. Your music and recordings stay on your phone. A device can be blocked by the developer if a license is abused.
+Seraphim DJ works on your own music files on your phone.random It does not read your contacts, messages or location. Your music and recordings stay on your phone. A device can be blocked by the developer if a license is abused.
 
 ## Contact
 Use **Settings > Seek help** inside the app, or open an Issue in this repository.
